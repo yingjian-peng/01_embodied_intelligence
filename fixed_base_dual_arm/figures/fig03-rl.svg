@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="274" viewBox="0 0 900 274" role="img">
+<title>直接策略控制与残差强化学习</title>
+<desc>直接策略输出完整动作。残差策略输出修正量，与基础动作相加后送入底层控制器。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#50799a"/></marker><marker id="blue" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#155da6"/></marker><marker id="green" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#087a68"/></marker><marker id="red" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#cf4b37"/></marker></defs>
+<rect width="900" height="274" fill="white"/>
+<g text-anchor="middle" font-family="Microsoft YaHei, SimHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="165" y="26" font-size="22" fill="#155da6" font-weight="700">2.1　直接策略控制</text>
+<text x="165" y="150" font-size="22" fill="#087a68" font-weight="700">2.2　残差强化学习</text>
+<path d="M12 114H881" stroke="#afc9df" stroke-width="1.4" fill="none"/>
+<rect x="18" y="43" width="158" height="54" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="97" y="77" font-size="20" fill="#155da6" font-weight="700">双臂观测</text>
+<path d="M177 70H277" stroke="#155da6" stroke-width="2" fill="none" marker-end="url(#blue)"/>
+<rect x="282" y="43" width="184" height="54" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="374" y="77" font-size="20" fill="#155da6" font-weight="700">强化学习策略</text>
+<path d="M468 70H679" stroke="#155da6" stroke-width="2" fill="none" marker-end="url(#blue)"/>
+<text x="571" y="57" font-size="18" fill="#155da6" font-weight="700">双臂动作</text>
+<rect x="685" y="43" width="195" height="54" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="782.5" y="77" font-size="20" fill="#155da6" font-weight="700">底层控制器</text>
+<rect x="18" y="183" width="158" height="54" rx="5" fill="#dcf4ee" stroke="#89cdbf" stroke-width="1.2"/>
+<text x="97" y="217" font-size="20" fill="#087a68" font-weight="700">双臂观测</text>
+<path d="M177 210H215" stroke="#087a68" stroke-width="2" fill="none"/>
+<circle cx="215" cy="210" r="3" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<path d="M215 210V178H277" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<path d="M215 210V242H277" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<rect x="282" y="155" width="184" height="46" rx="5" fill="#dcf4ee" stroke="#89cdbf" stroke-width="1.2"/>
+<text x="374" y="185" font-size="20" fill="#087a68" font-weight="700">基础策略</text>
+<rect x="282" y="219" width="184" height="46" rx="5" fill="#dcf4ee" stroke="#89cdbf" stroke-width="1.2"/>
+<text x="374" y="249" font-size="20" fill="#087a68" font-weight="700">强化学习策略</text>
+<path d="M468 178H589V188" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<path d="M468 242H589V232" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<text x="524" y="168" font-size="17" fill="#087a68" font-weight="700">基础动作</text>
+<text x="524" y="264" font-size="17" fill="#087a68" font-weight="700">修正量</text>
+<circle cx="589" cy="210" r="18" fill="#fff" stroke="#087a68" stroke-width="2"/>
+<path d="M581 210H597M589 202V218" stroke="#087a68" stroke-width="2.8" fill="none"/>
+<path d="M608 210H679" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<rect x="685" y="183" width="195" height="54" rx="5" fill="#dcf4ee" stroke="#89cdbf" stroke-width="1.2"/>
+<text x="782.5" y="217" font-size="20" fill="#087a68" font-weight="700">底层控制器</text>
+</g>
+</svg>

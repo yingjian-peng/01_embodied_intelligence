@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="271" viewBox="0 0 900 271" role="img">
+<title>视觉语言动作模型的指令条件控制</title>
+<desc>视觉观测与初始状态相同，VLA 依据语言指令生成工件交接或放入料盒的双臂动作。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#50799a"/></marker><marker id="blue" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#155da6"/></marker><marker id="green" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#087a68"/></marker><marker id="red" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#cf4b37"/></marker></defs>
+<rect width="900" height="271" fill="white"/>
+<g text-anchor="middle" font-family="Microsoft YaHei, SimHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="154" y="25" font-size="21" fill="#155da6" font-weight="700">相同的视觉输入</text>
+<text x="493" y="25" font-size="21" fill="#155da6" font-weight="700">语言指令</text>
+<text x="775" y="25" font-size="21" fill="#087a68" font-weight="700">VLA 输出的双臂动作</text>
+<path d="M313 5V260" stroke="#afc9df" stroke-width="1.4" fill="none"/>
+<path d="M15 176h282" stroke="#50799a" stroke-width="2" fill="none"/>
+<g transform="translate(42 175) scale(1 1)">
+<rect x="-22" y="-7" width="44" height="8" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-14" y="-25" width="28" height="19" rx="3" fill="#a7d5ff" stroke="#163958" stroke-width="2"/>
+<path d="M0 -22L25 -90L55 -65H74" stroke="#163958" stroke-width="16" fill="none"/>
+<path d="M0 -22L25 -90L55 -65H74" stroke="#a7d5ff" stroke-width="12" fill="none"/>
+<path d="M0 -22L25 -90" stroke="#155da6" stroke-width="4" fill="none"/>
+<circle cx="0" cy="-22" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="0" cy="-22" r="5.39" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<circle cx="25" cy="-90" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="25" cy="-90" r="5.39" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<circle cx="55" cy="-65" r="9" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="55" cy="-65" r="4.41" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<g transform="translate(96 -65)">
+<rect x="-26" y="-14" width="10" height="28" rx="2" fill="#155da6" stroke="#163958" stroke-width="1.6"/>
+<path d="M-15 -10H-3V-6M-15 10H-3V6" stroke="#163958" stroke-width="4" fill="none"/>
+</g>
+</g>
+<g transform="translate(270 175) scale(-1 1)">
+<rect x="-22" y="-7" width="44" height="8" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-14" y="-25" width="28" height="19" rx="3" fill="#93d9cb" stroke="#163958" stroke-width="2"/>
+<path d="M0 -22L25 -90L46 -65H65" stroke="#163958" stroke-width="16" fill="none"/>
+<path d="M0 -22L25 -90L46 -65H65" stroke="#93d9cb" stroke-width="12" fill="none"/>
+<path d="M0 -22L25 -90" stroke="#087a68" stroke-width="4" fill="none"/>
+<circle cx="0" cy="-22" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="0" cy="-22" r="5.39" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<circle cx="25" cy="-90" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="25" cy="-90" r="5.39" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<circle cx="46" cy="-65" r="9" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="46" cy="-65" r="4.41" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<g transform="translate(87 -65)">
+<rect x="-26" y="-14" width="10" height="28" rx="2" fill="#087a68" stroke="#163958" stroke-width="1.6"/>
+<path d="M-15 -10H-3V-6M-15 10H-3V6" stroke="#163958" stroke-width="4" fill="none"/>
+</g>
+</g>
+<g transform="translate(143 110)">
+<rect x="-16" y="-6" width="26" height="12" rx="2" fill="#cf4b37" stroke="#9e3c30" stroke-width="1.5"/>
+<rect x="10" y="-4" width="9" height="8" rx="1.5" fill="#d2deea" stroke="#163958" stroke-width="1.2"/>
+<path d="M-10 -4V4M-5 -4V4" stroke="#ffe4d9" stroke-width="1.5" fill="none"/>
+</g>
+<g transform="translate(119 175)">
+<path d="M-39 -18L-34 0H34L39 -18Z" stroke="#50799a" stroke-width="2" fill="#e4f0ff"/>
+<rect x="-42" y="-22" width="84" height="6" rx="2" fill="#c0d9ef" stroke="#50799a" stroke-width="1.5"/>
+</g>
+<text x="154" y="213" font-size="18" fill="#163958" font-weight="400">左臂夹持红色插头</text>
+<text x="154" y="239" font-size="18" fill="#163958" font-weight="400">右臂待命，左侧有料盒</text>
+<rect x="335" y="42" width="306" height="64" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="488" y="70" font-size="20" fill="#155da6" font-weight="700">将插头交给右臂</text>
+<text x="488" y="95" font-size="18" fill="#163958" font-weight="400">目标为右侧夹爪</text>
+<rect x="335" y="165" width="306" height="64" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="488" y="193" font-size="20" fill="#155da6" font-weight="700">将插头放入左侧料盒</text>
+<text x="488" y="218" font-size="18" fill="#163958" font-weight="400">目标为料盒</text>
+<path d="M644 74H697" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<path d="M644 197H697" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<rect x="707" y="46" width="16" height="39" rx="3" fill="#155da6" stroke="#163958" stroke-width="1.5"/>
+<path d="M724 52H743V58M724 78H743V72" stroke="#155da6" stroke-width="5" fill="none"/>
+<rect x="846" y="46" width="16" height="39" rx="3" fill="#087a68" stroke="#163958" stroke-width="1.5"/>
+<path d="M845 52H804V58M845 78H804V72" stroke="#087a68" stroke-width="5" fill="none"/>
+<rect x="757" y="58" width="56" height="14" rx="2" fill="#cf4b37" stroke="#a63824" stroke-width="1.5"/>
+<rect x="813" y="61" width="11" height="8" rx="1" fill="#c6d9e6" stroke="#163958" stroke-width="1.5"/>
+<text x="784" y="113" font-size="18" fill="#163958" font-weight="400">右臂夹稳，左臂释放</text>
+<path d="M334 133H889" stroke="#afc9df" stroke-width="1.5" fill="none"/>
+<rect x="716" y="165" width="17" height="39" rx="3" fill="#155da6" stroke="#163958" stroke-width="1.5"/>
+<path d="M733 170H773V177M733 199H773V191" stroke="#155da6" stroke-width="5" fill="none"/>
+<g transform="translate(782 184)">
+<rect x="-16" y="-6" width="26" height="12" rx="2" fill="#cf4b37" stroke="#9e3c30" stroke-width="1.5"/>
+<rect x="10" y="-4" width="9" height="8" rx="1.5" fill="#d2deea" stroke="#163958" stroke-width="1.2"/>
+<path d="M-10 -4V4M-5 -4V4" stroke="#ffe4d9" stroke-width="1.5" fill="none"/>
+</g>
+<path d="M784 196V212" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<g transform="translate(785 237)">
+<path d="M-39 -18L-34 0H34L39 -18Z" stroke="#50799a" stroke-width="2" fill="#e4f0ff"/>
+<rect x="-42" y="-22" width="84" height="6" rx="2" fill="#c0d9ef" stroke="#50799a" stroke-width="1.5"/>
+</g>
+<text x="784" y="261" font-size="18" fill="#163958" font-weight="400">左臂放置，右臂待命</text>
+</g>
+</svg>

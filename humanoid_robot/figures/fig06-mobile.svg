@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="236" viewBox="0 0 760 236"
+     font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" text-anchor="middle"
+     fill="#16344e" role="img" aria-labelledby="title desc">
+  <title id="title">上下半身解耦控制与统一全身控制的动作接口对比</title>
+  <desc id="desc">相同的任务目标和机器人状态可以送入两个控制器分别生成上下肢指令，也可以由统一策略联合生成全身运动参考与夹爪指令。</desc>
+  <rect x=".5" y=".5" width="759" height="235" rx="12" fill="#f7fafc" stroke="#cbd9e5"/>
+  <path d="M14 135H746" stroke="#b9cfdf" stroke-dasharray="4 4"/>
+
+  <g id="decoupled">
+    <rect x="14" y="14" width="136" height="106" rx="7" fill="#185da8"/>
+    <g fill="#fff" font-weight="bold">
+      <text x="82" y="59" font-size="16">4.1</text>
+      <text x="82" y="83">上下半身解耦控制</text>
+    </g>
+    <g fill="#e4f0ff">
+      <rect x="168" y="31" width="122" height="72" rx="7"/>
+      <rect x="330" y="14" width="180" height="48" rx="7"/>
+      <rect x="330" y="72" width="180" height="48" rx="7"/>
+      <rect x="542" y="14" width="204" height="48" rx="7"/>
+      <rect x="542" y="72" width="204" height="48" rx="7"/>
+    </g>
+    <g fill="#185da8" font-weight="bold">
+      <text x="229" y="61">任务目标</text>
+      <text x="420" y="34">上肢控制器</text>
+      <text x="420" y="92">下肢控制器</text>
+    </g>
+    <text x="229" y="83">机器人状态</text>
+    <text x="420" y="53">末端位姿与夹爪开度</text>
+    <text x="420" y="111">基座速度与高度</text>
+    <text x="644" y="43">双臂关节目标与夹爪指令</text>
+    <text x="644" y="101">双腿关节目标</text>
+    <path d="M290 67H309M322 38H309V96H322M510 38H534M510 96H534" stroke="#185da8" stroke-width="1.7" fill="none"/>
+    <circle cx="309" cy="67" r="2.6" fill="#185da8"/>
+    <path d="M329 38l-8 -4v8Z M329 96l-8 -4v8Z M541 38l-8 -4v8Z M541 96l-8 -4v8Z" fill="#185da8"/>
+  </g>
+
+  <g id="unified">
+    <rect x="14" y="150" width="136" height="72" rx="7" fill="#06745e"/>
+    <g fill="#fff" font-weight="bold">
+      <text x="82" y="179" font-size="16">4.2</text>
+      <text x="82" y="202">统一全身控制</text>
+    </g>
+    <g fill="#dbf5ed">
+      <rect x="168" y="150" width="122" height="72" rx="7"/>
+      <rect x="330" y="150" width="180" height="72" rx="7"/>
+      <rect x="542" y="150" width="204" height="72" rx="7"/>
+    </g>
+    <g fill="#06745e" font-weight="bold">
+      <text x="229" y="180">任务目标</text>
+      <text x="420" y="180">统一全身策略</text>
+    </g>
+    <text x="229" y="202">机器人状态</text>
+    <text x="420" y="202">协调步行、俯身与抓放</text>
+    <text x="644" y="180">全身运动参考</text>
+    <text x="644" y="202">左右夹爪开合指令</text>
+    <path d="M290 186H322 M510 186H534" stroke="#06745e" stroke-width="1.7" fill="none"/>
+    <path d="M329 186l-8 -4v8Z M541 186l-8 -4v8Z" fill="#06745e"/>
+  </g>
+</svg>

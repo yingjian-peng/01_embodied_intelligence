@@ -1,0 +1,71 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="656" height="186" viewBox="0 0 880 250" role="img" aria-labelledby="il-title il-description">
+  <title id="il-title">四足机器人模仿学习与动作跟踪</title>
+  <desc id="il-description">专家示范与策略蒸馏用专家指令监督学生策略。参考动作跟踪根据动作相位比较姿态和足端轨迹。运动先验从示范片段中学习步态风格，允许机器人根据地形调整落足点。</desc>
+  <defs>
+    <marker id="il-arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#427299"/>
+    </marker>
+    <g id="il-joint" stroke="#205684" stroke-width="2.2" fill="#fff"><circle r="4.5"/></g>
+    <g id="il-panel"><rect width="254" height="66" rx="4" fill="#e4f0ff" stroke="#9abfe7" stroke-width="1.2"/></g>
+  </defs>
+  <rect width="880" height="250" fill="#fff"/>
+  <path d="M295 8V240M585 8V240" stroke="#afcde1" stroke-width="1.3"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#155da6" font-size="20" font-weight="bold">
+    <text x="150" y="25">2.1　专家示范与策略蒸馏</text>
+    <text fill="#087a68" x="440" y="25">2.2　参考动作跟踪</text>
+    <text x="730" y="25">2.3　运动先验与地形适应</text>
+  </g>
+  <!-- Two action sequences at the same observations. -->
+  <g stroke-linejoin="round" fill="none">
+    <path d="M48 46V111H251" stroke="#8db2c9" stroke-width="1.5"/>
+    <path d="M55 90L85 78 115 52 145 61 175 83 205 89 235 64" stroke="#1e3e57" stroke-width="3"/>
+    <path d="M55 98L85 85 115 63 145 69 175 93 205 99 235 73" stroke="#008b74" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <g fill="#1e3e57"><circle cx="55" cy="90" r="3.6"/><circle cx="85" cy="78" r="3.6"/><circle cx="115" cy="52" r="3.6"/><circle cx="145" cy="61" r="3.6"/><circle cx="175" cy="83" r="3.6"/><circle cx="205" cy="89" r="3.6"/><circle cx="235" cy="64" r="3.6"/></g>
+    <path d="M59 132H95" stroke="#1e3e57" stroke-width="3"/><circle cx="77" cy="132" r="3.5" fill="#1e3e57"/>
+    <path d="M157 132H193" stroke="#008b74" stroke-width="2.5" stroke-dasharray="6 4"/>
+  </g>
+  <!-- Three phases of a leg swing, with the foot following a reference arc. -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M337 111H543" stroke="#8db2c9" stroke-width="1.5"/>
+    <path d="M360 107Q440 58 520 107" stroke="#e48320" stroke-dasharray="4 5" stroke-width="2.3"/>
+    <path d="M358 45H390M424 45H456M490 45H522" stroke="#427da4" stroke-width="6"/>
+    <path d="M374 45L348 74 360 107M506 45L489 79 520 107" stroke="#7daace" stroke-width="4.5"/>
+    <path d="M440 45L406 62 440 83" stroke="#155da6" stroke-width="5.2"/>
+    <use xlink:href="#il-joint" x="374" y="45"/><use xlink:href="#il-joint" x="348" y="74"/>
+    <use xlink:href="#il-joint" x="440" y="45"/><use xlink:href="#il-joint" x="406" y="62"/>
+    <use xlink:href="#il-joint" x="506" y="45"/><use xlink:href="#il-joint" x="489" y="79"/>
+    <g fill="#155da6"><circle cx="360" cy="107" r="4"/><circle cx="440" cy="83" r="4"/><circle cx="520" cy="107" r="4"/></g>
+  </g>
+  <!-- Stepping onto a raised foothold. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M626 112H730V98H799V84H837" stroke="#248972" stroke-width="2" fill="none"/>
+    <g stroke="#60a0cf" stroke-width="4.5" fill="none">
+      <path d="M698 72L685 90 710 110H716"/><path d="M764 58L751 78 780 96H786"/>
+    </g>
+    <g transform="translate(730 65) rotate(-12)">
+      <path d="M-54 -8L-42 -15H42L56 -9 60 4 50 10H-46L-56 3Z" fill="#a7d4ff" stroke="#163e64" stroke-width="2.2"/>
+      <path d="M-22 -8H22M-22 -3H10" stroke="#2979aa" stroke-width="2"/>
+      <path d="M44 -7L53 -4 54 1H44Z" fill="#007c72"/>
+    </g>
+    <path d="M689 75L661 87 670 110H677M759 62L742 81 766 89H773" stroke="#155da6" stroke-width="6" fill="none"/>
+    <g fill="#effaff" stroke="#1b5083" stroke-width="2.6">
+      <circle cx="689" cy="75" r="7"/><circle cx="759" cy="62" r="7"/>
+      <circle cx="661" cy="87" r="3.8"/><circle cx="742" cy="81" r="3.8"/>
+    </g>
+    <path d="M777 87Q793 64 816 80" stroke="#427299" stroke-width="1.9" stroke-dasharray="4 4" marker-end="url(#il-arrow)" fill="none"/>
+  </g>
+  <g stroke="#427299" stroke-width="1.6" marker-end="url(#il-arrow)">
+    <path d="M150 151V173"/><path d="M440 151V173"/><path d="M730 151V173"/>
+  </g>
+  <use xlink:href="#il-panel" x="23" y="177"/><rect x="313" y="177" width="254" height="66" rx="4" fill="#d8f4ed" stroke="#85cdbd" stroke-width="1.2"/><use xlink:href="#il-panel" x="603" y="177"/>
+  <g text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#1e3e57" font-size="18.5">
+    <text x="119" y="139">专家</text><text x="217" y="139">学生</text>
+    <text x="440" y="139">足端参考轨迹</text><text x="730" y="139">示范步态与地形信息</text>
+    <g font-size="20" font-weight="bold" fill="#155da6">
+      <text x="150" y="203">拟合专家指令</text><text fill="#087a68" x="440" y="203">跟踪参考动作</text><text x="730" y="203">保持步态风格</text>
+    </g>
+    <text x="150" y="230">根据观测预测关节目标</text>
+    <text x="440" y="230">按相位匹配姿态与足端位置</text>
+    <text x="730" y="230">根据地形调整步幅与落足点</text>
+  </g>
+</svg>

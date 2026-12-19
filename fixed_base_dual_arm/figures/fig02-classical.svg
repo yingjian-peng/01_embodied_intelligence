@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="269" viewBox="0 0 900 269" role="img">
+<title>双臂运动规划与视觉辅助柔顺操作</title>
+<desc>左图为两臂共同搬运工件。右图以端盖与轴为例，视觉定位后通过轴向力控制与横向螺旋搜索完成配合。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#50799a"/></marker><marker id="blue" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#155da6"/></marker><marker id="green" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#087a68"/></marker><marker id="red" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#cf4b37"/></marker></defs>
+<rect width="900" height="269" fill="white"/>
+<g text-anchor="middle" font-family="Microsoft YaHei, SimHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<text x="220" y="25" font-size="22" fill="#155da6" font-weight="700">1.1　双臂运动规划与操作</text>
+<text x="680" y="25" font-size="22" fill="#087a68" font-weight="700">1.2　视觉辅助与柔顺操作</text>
+<path d="M450 7V264" stroke="#afc9df" stroke-width="1.4" fill="none"/>
+<path d="M23 162h397" stroke="#50799a" stroke-width="2" fill="none"/>
+<path d="M480 162h393" stroke="#50799a" stroke-width="2" fill="none"/>
+<g transform="translate(62 161) scale(1 1)">
+<rect x="-22" y="-7" width="44" height="8" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-14" y="-25" width="28" height="19" rx="3" fill="#a7d5ff" stroke="#163958" stroke-width="2"/>
+<path d="M0 -22L25 -90L72 -65H91" stroke="#163958" stroke-width="16" fill="none"/>
+<path d="M0 -22L25 -90L72 -65H91" stroke="#a7d5ff" stroke-width="12" fill="none"/>
+<path d="M0 -22L25 -90" stroke="#155da6" stroke-width="4" fill="none"/>
+<circle cx="0" cy="-22" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="0" cy="-22" r="5.39" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<circle cx="25" cy="-90" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="25" cy="-90" r="5.39" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<circle cx="72" cy="-65" r="9" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="72" cy="-65" r="4.41" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<g transform="translate(113 -65)">
+<rect x="-26" y="-14" width="10" height="28" rx="2" fill="#155da6" stroke="#163958" stroke-width="1.6"/>
+<path d="M-15 -10H-3V-6M-15 10H-3V6" stroke="#163958" stroke-width="4" fill="none"/>
+</g>
+</g>
+<g transform="translate(380 161) scale(-1 1)">
+<rect x="-22" y="-7" width="44" height="8" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-14" y="-25" width="28" height="19" rx="3" fill="#93d9cb" stroke="#163958" stroke-width="2"/>
+<path d="M0 -22L25 -90L72 -65H91" stroke="#163958" stroke-width="16" fill="none"/>
+<path d="M0 -22L25 -90L72 -65H91" stroke="#93d9cb" stroke-width="12" fill="none"/>
+<path d="M0 -22L25 -90" stroke="#087a68" stroke-width="4" fill="none"/>
+<circle cx="0" cy="-22" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="0" cy="-22" r="5.39" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<circle cx="25" cy="-90" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="25" cy="-90" r="5.39" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<circle cx="72" cy="-65" r="9" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="72" cy="-65" r="4.41" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<g transform="translate(113 -65)">
+<rect x="-26" y="-14" width="10" height="28" rx="2" fill="#087a68" stroke="#163958" stroke-width="1.6"/>
+<path d="M-15 -10H-3V-6M-15 10H-3V6" stroke="#163958" stroke-width="4" fill="none"/>
+</g>
+</g>
+<rect x="175" y="87" width="92" height="18" rx="3" fill="#e6b86b" stroke="#9b6d2a" stroke-width="2"/>
+<path d="M190 92H252" stroke="#fff2ce" stroke-width="2" fill="none"/>
+<rect x="202" y="42" width="92" height="18" rx="2" fill="#fff7e4" stroke="none" stroke-width="1.5"/>
+<path d="M202 42H294V60H202Z" stroke="#9b6d2a" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M220 82Q220 69 241 64" stroke="#155da6" stroke-width="2.1" fill="none" stroke-dasharray="4 3" marker-end="url(#blue)"/>
+<text x="220" y="143" font-size="18" fill="#163958" font-weight="400">共持工件，保持相对位姿</text>
+<path d="M701 56L655 73L687 89Z" stroke="none" stroke-width="0" fill="#d3f2ea"/>
+<path d="M701 56L656 74M701 56L694 89" stroke="#087a68" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+<g transform="translate(706 53) rotate(-35)">
+<rect x="-9" y="-8" width="27" height="16" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-16" y="-6" width="7" height="12" rx="1" fill="#087a68" stroke="#163958" stroke-width="1.5"/>
+<circle cx="10" cy="0" r="2" fill="#fff" stroke="none" stroke-width="1.6"/>
+</g>
+<g transform="translate(517 161) scale(1 1)">
+<rect x="-22" y="-7" width="44" height="8" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-14" y="-25" width="28" height="19" rx="3" fill="#a7d5ff" stroke="#163958" stroke-width="2"/>
+<path d="M0 -22L25 -106L111 -81H130" stroke="#163958" stroke-width="16" fill="none"/>
+<path d="M0 -22L25 -106L111 -81H130" stroke="#a7d5ff" stroke-width="12" fill="none"/>
+<path d="M0 -22L25 -106" stroke="#155da6" stroke-width="4" fill="none"/>
+<circle cx="0" cy="-22" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="0" cy="-22" r="5.39" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<circle cx="25" cy="-106" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="25" cy="-106" r="5.39" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<circle cx="111" cy="-81" r="9" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="111" cy="-81" r="4.41" fill="#155da6" stroke="none" stroke-width="1.6"/>
+<g transform="translate(152 -81)">
+<rect x="-26" y="-14" width="10" height="28" rx="2" fill="#155da6" stroke="#163958" stroke-width="1.6"/>
+<path d="M-15 -10H-3V-6M-15 10H-3V6" stroke="#163958" stroke-width="4" fill="none"/>
+</g>
+</g>
+<g transform="translate(837 161) scale(-1 1)">
+<rect x="-22" y="-7" width="44" height="8" rx="2" fill="#163958" stroke="#163958" stroke-width="1.5"/>
+<rect x="-14" y="-25" width="28" height="19" rx="3" fill="#93d9cb" stroke="#163958" stroke-width="2"/>
+<path d="M0 -22L25 -58L111 -33H130" stroke="#163958" stroke-width="16" fill="none"/>
+<path d="M0 -22L25 -58L111 -33H130" stroke="#93d9cb" stroke-width="12" fill="none"/>
+<path d="M0 -22L25 -58" stroke="#087a68" stroke-width="4" fill="none"/>
+<circle cx="0" cy="-22" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="0" cy="-22" r="5.39" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<circle cx="25" cy="-58" r="11" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="25" cy="-58" r="5.39" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<circle cx="111" cy="-33" r="9" fill="#fff" stroke="#163958" stroke-width="2"/>
+<circle cx="111" cy="-33" r="4.41" fill="#087a68" stroke="none" stroke-width="1.6"/>
+<g transform="translate(152 -33)">
+<rect x="-26" y="-14" width="10" height="28" rx="2" fill="#087a68" stroke="#163958" stroke-width="1.6"/>
+<path d="M-15 -10H-3V-6M-15 10H-3V6" stroke="#163958" stroke-width="4" fill="none"/>
+</g>
+</g>
+<rect x="670" y="68" width="14" height="22" rx="2" fill="#ef8067" stroke="#983826" stroke-width="1.7"/>
+<path d="M674 89V80H680V89" stroke="#fff" stroke-width="2.2" fill="none"/>
+<rect x="672" y="107" width="12" height="39" rx="2" fill="#c3d4e6" stroke="#163958" stroke-width="1.8"/>
+<path d="M677 92V104" stroke="#cf4b37" stroke-width="1.8" fill="none" marker-end="url(#red)"/>
+<path d="M669 93L647 104H601" stroke="#50799a" stroke-width="1.4" fill="none"/>
+<text x="576" y="110" font-size="17" fill="#163958" font-weight="400">端盖</text>
+<path d="M667 134L644 141H620" stroke="#50799a" stroke-width="1.4" fill="none"/>
+<text x="606" y="148" font-size="17" fill="#163958" font-weight="400">轴</text>
+<path d="M699 94H730" stroke="#50799a" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<circle cx="763" cy="92" r="23" fill="#fff" stroke="#89cdbf" stroke-width="1.5"/>
+<path d="M763 92c4 -6 10 4 2 8c-13 6 -19 -14 -6 -20c18 -9 30 16 11 27c-8 5 -17 3 -23 -3" stroke="#087a68" stroke-width="2.1" fill="none" marker-end="url(#green)"/>
+<text x="763" y="62" font-size="16" fill="#087a68" font-weight="700">平面搜索</text>
+<path d="M220 167V190" stroke="#155da6" stroke-width="2" fill="none" marker-end="url(#blue)"/>
+<path d="M677 167V190" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<rect x="11" y="195" width="420" height="66" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="221" y="224" font-size="20" fill="#155da6" font-weight="700">按几何约束规划两臂轨迹</text>
+<text x="221" y="249" font-size="18" fill="#163958" font-weight="400">求解关节配置，检查整条路径的碰撞风险</text>
+<rect x="469" y="195" width="420" height="66" rx="5" fill="#dcf4ee" stroke="#89cdbf" stroke-width="1.2"/>
+<text x="679" y="224" font-size="20" fill="#087a68" font-weight="700">视觉定位后执行力位混合控制</text>
+<text x="679" y="249" font-size="18" fill="#163958" font-weight="400">一臂持轴，另一臂沿轴施力并横向搜索</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="194" viewBox="0 0 760 194"
+     font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" text-anchor="middle"
+     fill="#16344e" role="img" aria-labelledby="title desc">
+  <title id="title">视觉语言动作模型在原地操作与移动操作中的动作输出</title>
+  <desc id="desc">模型根据视觉观测与语言指令预测动作，也可接收机器人状态。原地操作主要输出手臂和夹爪指令。移动操作还需给出行走指令或全身运动参考。</desc>
+  <rect x=".5" y=".5" width="759" height="193" rx="12" fill="#f7fafc" stroke="#cbd9e5"/>
+  <g id="inputs">
+    <rect x="14" y="42" width="145" height="110" rx="7" fill="#e7eef5"/>
+    <text x="86.5" y="68" font-weight="bold">视觉观测</text>
+    <text x="86.5" y="93" font-weight="bold">语言指令</text>
+    <path d="M30 108H143" stroke="#b7cbdc"/>
+    <text x="86.5" y="133">机器人状态（可选）</text>
+    <path d="M159 97H178" stroke="#365872" stroke-width="1.7"/>
+    <path d="M185 97l-8 -4v8Z" fill="#365872"/>
+    <rect x="186" y="54" width="150" height="86" rx="7" fill="#203f59"/>
+    <g fill="#fff" font-weight="bold">
+      <text x="261" y="92" font-size="17">VLA</text>
+      <text x="261" y="117">视觉语言动作模型</text>
+    </g>
+  </g>
+  <path d="M336 97H355M367 48H355V134H367" fill="none" stroke="#365872" stroke-width="1.7"/>
+  <circle cx="355" cy="97" r="2.6" fill="#365872"/>
+  <path d="M374 48l-8 -4v8Z M374 134l-8 -4v8Z" fill="#365872"/>
+  <g id="stationary">
+    <rect x="375" y="14" width="371" height="68" rx="7" fill="#e4f0ff"/>
+    <text x="560.5" y="41" font-weight="bold" fill="#185da8">5.1　面向原地操作的 VLA</text>
+    <text x="560.5" y="65">手臂关节目标或末端位姿、夹爪开合指令</text>
+  </g>
+  <g id="mobile">
+    <rect x="375" y="90" width="371" height="90" rx="7" fill="#dbf5ed"/>
+    <text x="560.5" y="114" font-weight="bold" fill="#06745e">5.2　面向移动操作的 VLA</text>
+    <g text-anchor="start">
+      <text x="403" y="140" fill="#06745e" font-weight="bold">解耦控制</text>
+      <text x="403" y="164" fill="#06745e" font-weight="bold">统一全身控制</text>
+      <text x="509" y="140">行走指令、末端目标与夹爪指令</text>
+      <text x="509" y="164">全身运动参考与夹爪指令</text>
+    </g>
+  </g>
+</svg>

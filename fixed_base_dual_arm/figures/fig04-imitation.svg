@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="263" viewBox="0 0 900 263" role="img">
+<title>三种模仿学习策略的动作预测方式</title>
+<desc>以单步行为克隆为基线，对比动作分块与扩散策略。每一格代表一个控制周期的双臂指令。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#50799a"/></marker><marker id="blue" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#155da6"/></marker><marker id="green" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#087a68"/></marker><marker id="red" viewBox="0 0 10 10" markerWidth="5.4" markerHeight="5.4" refX="8.5" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#cf4b37"/></marker></defs>
+<rect width="900" height="263" fill="white"/>
+<g text-anchor="middle" font-family="Microsoft YaHei, SimHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<path d="M300 6V257M600 6V257" stroke="#afc9df" stroke-width="1.4" fill="none"/>
+<g transform="translate(0 0)">
+<text x="150" y="26" font-size="21" fill="#155da6" font-weight="700">3.1　行为克隆（BC）</text>
+<text x="150" y="59" font-size="18" fill="#163958" font-weight="400">当前观测</text>
+<path d="M150 66V120" stroke="#155da6" stroke-width="2" fill="none" marker-end="url(#blue)"/>
+<text x="208" y="98" font-size="16" fill="#163958" font-weight="400">单步预测</text>
+<rect x="46" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M52 144l7 -5l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<rect x="81" y="129" width="31" height="26" rx="3" fill="#f3f6f8" stroke="#d9e3ec" stroke-width="1"/>
+<rect x="116" y="129" width="31" height="26" rx="3" fill="#f3f6f8" stroke="#d9e3ec" stroke-width="1"/>
+<rect x="151" y="129" width="31" height="26" rx="3" fill="#f3f6f8" stroke="#d9e3ec" stroke-width="1"/>
+<rect x="186" y="129" width="31" height="26" rx="3" fill="#f3f6f8" stroke="#d9e3ec" stroke-width="1"/>
+<rect x="221" y="129" width="31" height="26" rx="3" fill="#f3f6f8" stroke="#d9e3ec" stroke-width="1"/>
+<text x="149" y="178" font-size="16" fill="#50799a" font-weight="400">时间</text>
+<path d="M175 172H247" stroke="#50799a" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="12" y="190" width="276" height="65" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="150" y="218.5" font-size="20" fill="#155da6" font-weight="700">预测下一步动作</text>
+<text x="150" y="243.5" font-size="18" fill="#163958" font-weight="400">执行后重新观测</text>
+</g>
+<g transform="translate(300 0)">
+<text x="150" y="26" font-size="21" fill="#087a68" font-weight="700">3.2　动作分块（ACT）</text>
+<text x="150" y="59" font-size="18" fill="#163958" font-weight="400">当前观测</text>
+<path d="M150 66V120" stroke="#087a68" stroke-width="2" fill="none" marker-end="url(#green)"/>
+<text x="208" y="98" font-size="16" fill="#163958" font-weight="400">整段预测</text>
+<rect x="46" y="129" width="31" height="26" rx="3" fill="#dcf4ee" stroke="#087a68" stroke-width="1"/>
+<path d="M52 144l7 -5l11 4" stroke="#087a68" stroke-width="2.3" fill="none"/>
+<rect x="81" y="129" width="31" height="26" rx="3" fill="#dcf4ee" stroke="#087a68" stroke-width="1"/>
+<path d="M87 144l7 -3l11 4" stroke="#087a68" stroke-width="2.3" fill="none"/>
+<rect x="116" y="129" width="31" height="26" rx="3" fill="#dcf4ee" stroke="#087a68" stroke-width="1"/>
+<path d="M122 144l7 -8l11 4" stroke="#087a68" stroke-width="2.3" fill="none"/>
+<rect x="151" y="129" width="31" height="26" rx="3" fill="#dcf4ee" stroke="#087a68" stroke-width="1"/>
+<path d="M157 144l7 -4l11 4" stroke="#087a68" stroke-width="2.3" fill="none"/>
+<rect x="186" y="129" width="31" height="26" rx="3" fill="#dcf4ee" stroke="#087a68" stroke-width="1"/>
+<path d="M192 144l7 -8l11 4" stroke="#087a68" stroke-width="2.3" fill="none"/>
+<rect x="221" y="129" width="31" height="26" rx="3" fill="#dcf4ee" stroke="#087a68" stroke-width="1"/>
+<path d="M227 144l7 -2l11 4" stroke="#087a68" stroke-width="2.3" fill="none"/>
+<text x="149" y="178" font-size="16" fill="#50799a" font-weight="400">时间</text>
+<path d="M175 172H247" stroke="#50799a" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="12" y="190" width="276" height="65" rx="5" fill="#dcf4ee" stroke="#89cdbf" stroke-width="1.2"/>
+<text x="150" y="218.5" font-size="20" fill="#087a68" font-weight="700">一次预测一段动作</text>
+<text x="150" y="243.5" font-size="18" fill="#163958" font-weight="400">可融合重叠时刻的预测</text>
+</g>
+<g transform="translate(600 0)">
+<text x="150" y="26" font-size="21" fill="#155da6" font-weight="700">3.3　扩散策略（DP）</text>
+<text x="150" y="59" font-size="18" fill="#163958" font-weight="400">当前观测与噪声动作序列</text>
+<path d="M52 79L62 70L73 90L84 74L95 87L105 69L113 83L123 78L137 90L148 74L156 88L170 69L181 76L193 70L204 89L214 77L230 87L247 70" stroke="#50799a" stroke-width="2" fill="none"/>
+<path d="M150 94V122" stroke="#155da6" stroke-width="1.7" fill="none" marker-end="url(#blue)"/>
+<text x="204" y="113" font-size="16" fill="#163958" font-weight="400">迭代去噪</text>
+<rect x="46" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M52 144l7 -5l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<rect x="81" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M87 144l7 -3l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<rect x="116" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M122 144l7 -8l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<rect x="151" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M157 144l7 -4l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<rect x="186" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M192 144l7 -8l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<rect x="221" y="129" width="31" height="26" rx="3" fill="#e4f0ff" stroke="#155da6" stroke-width="1"/>
+<path d="M227 144l7 -2l11 4" stroke="#155da6" stroke-width="2.3" fill="none"/>
+<text x="149" y="178" font-size="16" fill="#50799a" font-weight="400">时间</text>
+<path d="M175 172H247" stroke="#50799a" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="12" y="190" width="276" height="65" rx="5" fill="#e4f0ff" stroke="#afc9df" stroke-width="1.2"/>
+<text x="150" y="218.5" font-size="20" fill="#155da6" font-weight="700">生成一段动作序列</text>
+<text x="150" y="243.5" font-size="18" fill="#163958" font-weight="400">执行前段后滚动更新</text>
+</g>
+</g>
+</svg>

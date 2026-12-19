@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" font-size="14" fill="#19344e">
+<title>强化学习移动策略的部署与状态反馈</title>
+<rect x=".5" y=".5" width="759" height="189" rx="10" fill="#f7fafc" stroke="#cfdeea"/>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#55738c"/></marker></defs>
+<g transform="translate(16 12)"><rect width="142" height="48" rx="6" fill="#203f59"/><text x="71" y="20" font-weight="bold" fill="white">运动指令</text><text x="71" y="38" font-size="12" fill="#d9e8f4">线速度 · 偏航角速度</text></g>
+<g transform="translate(16 71)"><rect width="142" height="48" rx="6" fill="#203f59"/><text x="71" y="20" font-weight="bold" fill="white">本体观测</text><text x="71" y="38" font-size="12" fill="#d9e8f4">姿态 · 关节状态</text></g>
+<g transform="translate(16 130)"><rect width="142" height="48" rx="6" fill="#d8f3eb"/><text x="71" y="20" font-weight="bold" fill="#086451">环境观测（可选）</text><text x="71" y="38" font-size="12" fill="#36516b">深度图 · 地形高程</text></g>
+<g transform="translate(193 71)"><rect width="118" height="48" rx="6" fill="#dcecff"/><text x="59" y="20" font-weight="bold" fill="#184b87">策略推理</text><text x="59" y="38" font-size="12" fill="#36516b">已训练的策略网络</text></g>
+<g transform="translate(335 71)"><rect width="120" height="48" rx="6" fill="#dcecff"/><text x="60" y="20" font-weight="bold" fill="#184b87">动作映射</text><text x="60" y="38" font-size="12" fill="#36516b">缩放 · 偏置 · 限幅</text></g>
+<g transform="translate(479 71)"><rect width="120" height="48" rx="6" fill="#d8f3eb"/><text x="60" y="20" font-weight="bold" fill="#086451">关节目标位置</text><text x="60" y="38" font-size="12" fill="#36516b">PD 控制</text></g>
+<g transform="translate(623 71)"><rect width="120" height="48" rx="6" fill="#203f59"/><text x="60" y="20" font-weight="bold" fill="white">机器人本体</text><text x="60" y="38" font-size="12" fill="#d9e8f4">驱动与运动响应</text></g>
+<g fill="none" stroke="#55738c" stroke-width="1.6" marker-end="url(#a)">
+<path d="M158 36H165V52H252V70"/><path d="M158 95H192"/><path d="M158 154H252V120" stroke-dasharray="4 3"/>
+<path d="M311 95H334"/><path d="M455 95H478"/><path d="M599 95H622"/>
+<path d="M683 71V6H8V95H15"/>
+</g>
+
+<text x="464" y="28" font-size="13">状态反馈 · IMU 与关节编码器</text>
+<text x="507" y="160" font-size="13" fill="#166752">虚线表示感知行走策略的附加输入</text>
+</svg>

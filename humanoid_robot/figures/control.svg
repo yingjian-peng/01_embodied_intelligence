@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" viewBox="0 0 760 252" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#19344e">
+<title>位置型策略与分层优化的闭环控制路径</title>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f3f7fb"/></linearGradient>
+<linearGradient id="navy" x2="0.6" y2="1"><stop stop-color="#284d6c"/><stop offset="1" stop-color="#102c45"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="759" height="251" rx="12" fill="url(#bg)" stroke="#d2deea"/>
+<g text-anchor="middle">
+<text x="72" y="28" font-weight="bold">输入信号</text>
+<text x="685" y="28" font-weight="bold">执行系统</text>
+<rect x="18" y="45" width="108" height="128" rx="9" fill="url(#navy)"/>
+<rect x="631" y="45" width="108" height="128" rx="9" fill="url(#navy)"/>
+<g fill="white" font-weight="bold"><text x="72" y="72">运动指令</text><text x="72" y="136">本体状态</text>
+<text x="685" y="72">关节驱动器</text><text x="685" y="136">机器人本体</text></g>
+<g font-size="12" fill="#c6ddeb"><text x="72" y="93">线速度 · 角速度</text><text x="72" y="156">姿态 · 关节状态</text>
+<text x="685" y="93">电流环</text><text x="685" y="156">多关节运动</text></g>
+<path d="M31 109H113M644 109H726" stroke="#51708a"/>
+<g transform="translate(0 0)">
+<rect x="152" y="12" width="453" height="83" rx="9" fill="#edf5ff" stroke="#b6d5f3"/>
+<rect x="164" y="20" width="18" height="17" rx="4" fill="#165cb3"/>
+<text x="173" y="33" fill="white" font-size="12" font-weight="bold">A</text>
+<text x="191" y="33" text-anchor="start" font-weight="bold" fill="#165cb3">学习控制</text>
+<path d="M259 29H591" stroke="#b6d5f3"/>
+<g transform="translate(164 0)"><rect y="43" width="119" height="44" rx="5" fill="white" stroke="#b6d5f3"/>
+<text x="59.5" y="61" font-weight="bold">位置型策略</text><text x="59.5" y="78" fill="#165cb3" font-size="12">策略推理</text></g>
+<g transform="translate(319 0)"><rect y="43" width="119" height="44" rx="5" fill="white" stroke="#b6d5f3"/>
+<text x="59.5" y="61" font-weight="bold">关节目标位置</text><text x="59.5" y="78" fill="#165cb3" font-size="12">缩放与限幅</text></g>
+<g transform="translate(474 0)"><rect y="43" width="119" height="44" rx="5" fill="white" stroke="#b6d5f3"/>
+<text x="59.5" y="61" font-weight="bold">比例微分控制</text><text x="59.5" y="78" fill="#165cb3" font-size="12">PD</text></g>
+<path d="M163 65l-8 -4v8Z" fill="#165cb3"/><path d="M283 65H311" stroke="#165cb3" stroke-width="1.7"/><path d="M318 65l-8 -4v8Z" fill="#165cb3"/><path d="M438 65H466" stroke="#165cb3" stroke-width="1.7"/><path d="M473 65l-8 -4v8Z" fill="#165cb3"/></g>
+<g transform="translate(0 92)">
+<rect x="152" y="12" width="453" height="83" rx="9" fill="#e9f7f4" stroke="#a6dcd0"/>
+<rect x="164" y="20" width="18" height="17" rx="4" fill="#087665"/>
+<text x="173" y="33" fill="white" font-size="12" font-weight="bold">B</text>
+<text x="191" y="33" text-anchor="start" font-weight="bold" fill="#087665">分层优化</text>
+<path d="M259 29H591" stroke="#a6dcd0"/>
+<g transform="translate(164 0)"><rect y="43" width="119" height="44" rx="5" fill="white" stroke="#a6dcd0"/>
+<text x="59.5" y="61" font-weight="bold">模型预测控制</text><text x="59.5" y="78" fill="#087665" font-size="12">MPC</text></g>
+<g transform="translate(319 0)"><rect y="43" width="119" height="44" rx="5" fill="white" stroke="#a6dcd0"/>
+<text x="59.5" y="61" font-weight="bold">质心与接触力</text><text x="59.5" y="78" fill="#087665" font-size="12">参考轨迹</text></g>
+<g transform="translate(474 0)"><rect y="43" width="119" height="44" rx="5" fill="white" stroke="#a6dcd0"/>
+<text x="59.5" y="61" font-weight="bold">全身控制</text><text x="59.5" y="78" fill="#087665" font-size="12">WBC</text></g>
+<path d="M163 65l-8 -4v8Z" fill="#087665"/><path d="M283 65H311" stroke="#087665" stroke-width="1.7"/><path d="M318 65l-8 -4v8Z" fill="#087665"/><path d="M438 65H466" stroke="#087665" stroke-width="1.7"/><path d="M473 65l-8 -4v8Z" fill="#087665"/></g>
+<path d="M126 109H140M140 65V157M618 65V157M618 109H626" fill="none" stroke="#526e88" stroke-width="1.7"/>
+<path d="M140 65H155M593 65H618" stroke="#165cb3" stroke-width="1.7"/>
+<path d="M140 157H155M593 157H618" stroke="#087665" stroke-width="1.7"/>
+<path d="M631 109l-8 4v-8Z" fill="#526e88"/>
+<circle cx="140" cy="109" r="3" fill="#526e88"/>
+<circle cx="618" cy="109" r="3" fill="#526e88"/>
+<path d="M685 173V214Q685 222 677 222H80Q72 222 72 214V180" stroke="#526e88" stroke-width="1.7" fill="none"/>
+<path d="M72 173l-4 8h8Z" fill="#526e88"/>
+<rect x="204" y="205" width="348" height="34" rx="17" fill="#fff" stroke="#b5c7d8"/>
+<text x="378" y="227" font-size="13">状态反馈　IMU 与关节编码器测量 → 状态估计</text>
+</g></svg>

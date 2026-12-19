@@ -1,0 +1,62 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="656" height="212" viewBox="0 0 880 284" role="img" aria-labelledby="title desc">
+  <title id="title">四足机器人强化学习运动控制的训练与部署</title>
+  <desc id="desc">仿真时，策略与并行环境交互，利用采集的轨迹进行 PPO 更新。部署时由训练好的策略生成动作，映射为关节目标位置，经 PD 控制驱动四足机器人，传感器反馈用于下一周期的策略推理。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="6" markerHeight="6" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#427299"/>
+    </marker>
+    <g id="box"><rect width="156" height="68" rx="4" fill="#e4f0ff" stroke="#9abfe7" stroke-width="1.2"/></g>
+    <g id="real"><rect width="156" height="68" rx="4" fill="#d8f4ed" stroke="#85cdbd" stroke-width="1.2"/></g>
+  </defs>
+  <rect width="880" height="284" fill="#fff"/>
+  <g fill="none" stroke="#427299" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M266 82H304"/><path d="M462 82H500"/><path d="M658 82H696"/>
+    <path d="M776 48V21H188V46"/>
+    <path d="M188 116V166" stroke-dasharray="5 3"/>
+    <path d="M266 202H304"/><path d="M462 202H500"/><path d="M658 202H696"/>
+    <path d="M776 236V263H188V238"/>
+  </g>
+  <path d="M297 142H854" stroke="#aacbdd" stroke-width="1"/>
+  <g fill="#fff"><rect x="387" y="7" width="190" height="26"/><rect x="341" y="248" width="282" height="26"/></g>
+  <use xlink:href="#box" x="110" y="48"/><use xlink:href="#box" x="306" y="48"/>
+  <use xlink:href="#box" x="502" y="48"/><use xlink:href="#box" x="698" y="48"/>
+  <use xlink:href="#real" x="110" y="168"/><use xlink:href="#real" x="306" y="168"/>
+  <use xlink:href="#real" x="502" y="168"/>
+  <rect x="698" y="168" width="156" height="68" rx="4" fill="#effbf8" stroke="#85cdbd" stroke-width="1.2"/>
+  <g text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#155da6">
+    <g font-size="20" font-weight="bold">
+      <text x="54" y="88">仿真训练</text>
+      <text x="54" y="208" fill="#087a68">实机部署</text>
+    </g>
+    <g font-size="20" font-weight="bold">
+      <text x="188" y="75">运动策略</text><text x="384" y="75">并行仿真</text>
+      <text x="580" y="75">轨迹采集</text><text x="776" y="75">PPO 优化</text>
+      <text x="188" y="195" fill="#087a68">策略推理</text><text x="384" y="195" fill="#087a68">动作映射</text>
+      <text x="580" y="195" fill="#087a68">关节 PD 控制</text>
+    </g>
+    <g font-size="18.5" fill="#1e3e57">
+      <text x="188" y="103">生成控制动作</text><text x="384" y="103">计算状态与奖励</text>
+      <text x="580" y="103">观测·动作·奖励</text><text x="776" y="103">更新策略参数</text>
+      <text x="188" y="223">速度指令与观测</text><text x="384" y="223">缩放·偏置·限幅</text>
+      <text x="580" y="223">跟踪目标位置</text>
+      <text x="482" y="27">更新后的策略</text>
+      <text x="482" y="269" fill="#087a68">机身姿态与关节状态反馈</text>
+      <text x="202" y="149" text-anchor="start">导出策略</text>
+    </g>
+  </g>
+  <!-- Side elevation of a quadruped, moving to the right. -->
+  <g transform="translate(776 202)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-59 26H59" stroke="#97b6ce" stroke-width="1.25"/>
+    <g stroke="#60a0cf" stroke-width="4" fill="none">
+      <path d="M-21 -10L-31 6 -14 23H-10"/><path d="M30 -10L19 5 40 22H44"/>
+    </g>
+    <path d="M-40 -19L-31 -24H31L43 -19 46 -10 39 -6H-35L-42 -11Z" fill="#a7d4ff" stroke="#163e64" stroke-width="2"/>
+    <path d="M-17 -19H16M-17 -15H7" stroke="#347cb9" stroke-width="1.6"/>
+    <path d="M34 -18L41 -16 42 -12H35Z" fill="#007c72"/>
+    <path d="M-30 -11L-44 5 -36 23H-32M23 -11L6 4 17 23H21" stroke="#155da6" stroke-width="5.5" fill="none"/>
+    <g fill="#effaff" stroke="#1b5083" stroke-width="2.5">
+      <circle cx="-30" cy="-11" r="6"/><circle cx="23" cy="-11" r="6"/>
+      <circle cx="-44" cy="5" r="3.2"/><circle cx="6" cy="4" r="3.2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="656" height="212" viewBox="0 0 880 284" role="img" aria-labelledby="mm-title mm-desc">
+  <title id="mm-title">腿臂一体化控制与视觉引导的分层控制对比</title>
+  <desc id="mm-desc">同一货架取物场景中，左侧的联合策略根据给定的机身速度与夹爪目标位姿，同时输出腿部与机械臂关节目标。右侧的视觉策略从图像中生成操作目标，交由下层全身控制器协调腿臂运动。</desc>
+  <defs>
+    <marker id="mm-arrow" viewBox="0 0 8 8" markerWidth="5.6" markerHeight="5.6" refX="7.2" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#427299"/>
+    </marker>
+    <g id="mm-pivot">
+      <circle r="6.7" fill="#f0f9ff" stroke="#15538b" stroke-width="2.5"/>
+      <circle r="2.4" fill="#4396bc"/>
+    </g>
+    <circle id="mm-knee" r="3.6" fill="#fff" stroke="#1b5083" stroke-width="2.4"/>
+    <g id="mm-shelf" stroke-linejoin="round">
+      <path d="M43 147H396" stroke="#4094bb" stroke-width="1.7"/>
+      <path d="M371 46H378V146H371Z" fill="#c1dcf6" stroke="#38788e" stroke-width="1.6"/>
+      <path d="M298 106H371V112H298ZM298 134H371V139H298Z" fill="#c2efe8" stroke="#38788e" stroke-width="1.6"/>
+      <rect x="320" y="77" width="31" height="28" rx="1.8" fill="#ffc36b" stroke="#a75a0b" stroke-width="2"/>
+      <path d="M332 78H339V87H332Z" fill="#fff"/>
+      <path d="M325 98H334" stroke="#2875ab" stroke-width="2"/>
+    </g>
+    <g id="mm-platform" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Four legs and the body-mounted arm share the same platform in both panels. -->
+      <path d="M112 105 94 127 114 144H121M167 103 150 125 159 144H166" stroke="#487aaa" stroke-width="5" fill="none"/>
+      <path d="M83 92 94 86H187L201 93 204 102 195 108H89L81 102Z" fill="#a7d4ff" stroke="#163e64" stroke-width="2.4"/>
+      <path d="M116 94H158M116 99H144" stroke="#347cb9" stroke-width="2"/>
+      <path d="M189 94 197 96 198 101H189Z" fill="#007c72"/>
+      <path d="M99 102 75 123 84 144H91M181 102 164 125 188 144H195" stroke="#1e3e57" stroke-width="6" fill="none"/>
+      <use xlink:href="#mm-pivot" x="99" y="102"/><use xlink:href="#mm-pivot" x="181" y="102"/>
+      <use xlink:href="#mm-knee" x="75" y="123"/><use xlink:href="#mm-knee" x="164" y="125"/>
+      <rect x="135" y="79" width="42" height="7" rx="2" fill="#189f99" stroke="#0b5677" stroke-width="1.8"/>
+      <path d="M143 78V70H169V78" fill="#c3dfec" stroke="#104c76" stroke-width="2"/>
+      <path d="M156 71 201 44 255 55 273 66" stroke="#1e3e57" stroke-width="10" fill="none"/>
+      <path d="M156 71 201 44 255 55 273 66" stroke="#b8dcec" stroke-width="5.2" fill="none"/>
+      <use xlink:href="#mm-pivot" x="156" y="71"/><use xlink:href="#mm-pivot" x="201" y="44"/>
+      <use xlink:href="#mm-pivot" x="255" y="55"/>
+      <g transform="translate(273 66) rotate(15)">
+        <rect x="-2" y="-8" width="14" height="16" rx="2" fill="#189f99" stroke="#1e5487" stroke-width="2"/>
+        <path d="M11 -4 17 -11H31V-8M11 4 17 11H31V8" fill="none" stroke="#30537c" stroke-width="3.5"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="880" height="284" fill="#fff"/>
+  <path d="M440 8V274" stroke="#afcde1" stroke-width="1.3"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#155da6" font-size="20" font-weight="bold">
+    <text x="220" y="25">3.1　腿臂一体化控制</text>
+    <text fill="#087a68" x="660" y="25">3.2　视觉引导的分层控制</text>
+  </g>
+  <!-- Velocity command and a prescribed gripper target. -->
+  <use xlink:href="#mm-shelf"/><use xlink:href="#mm-platform"/>
+  <g stroke="#427299" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M216 125H268" marker-end="url(#mm-arrow)"/>
+    <path d="M305 67Q323 48 335 69" stroke-dasharray="4 4" marker-end="url(#mm-arrow)"/>
+    <path d="M317 90H326M345 90H354M335.5 73V82M335.5 98V105" stroke-width="1.9"/>
+    <circle cx="335.5" cy="90" r="7.8" fill="#fff" stroke-width="1.8"/>
+    <circle cx="335.5" cy="90" r="2.3" stroke="none" fill="#1e5487"/>
+  </g>
+  <!-- The camera observes the object before the upper policy generates a target. -->
+  <g transform="translate(440 0)">
+    <path d="M201 98 355 68 355 113Z" fill="#ccf7ec"/>
+    <path d="M201 98 355 68M201 98 355 113" fill="none" stroke="#149b91" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <use xlink:href="#mm-shelf"/><use xlink:href="#mm-platform"/>
+    <rect x="193" y="90" width="16" height="13" rx="3" fill="#e0f4ff" stroke="#15538b" stroke-width="2"/>
+    <circle cx="202" cy="96.5" r="4" fill="#01746b"/>
+    <path d="M313 84V70H325M346 70H358V84M358 96V110H346M325 110H313V96" fill="none" stroke="#008770" stroke-width="2.7"/>
+  </g>
+  <g fill="#e4f0ff" stroke="#9abfe7" stroke-width="1.2">
+    <rect x="37" y="207" width="366" height="68" rx="4"/>
+    <rect fill="#d8f4ed" stroke="#85cdbd" x="467" y="207" width="170" height="68" rx="4"/>
+    <rect fill="#d8f4ed" stroke="#85cdbd" x="683" y="207" width="170" height="68" rx="4"/>
+  </g>
+  <g fill="none" stroke="#427299" stroke-width="1.7" marker-end="url(#mm-arrow)">
+    <path d="M220 183V203"/><path d="M660 183V192H552V203"/>
+    <path d="M639 241H679"/>
+  </g>
+  <g text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#1e3e57" font-size="18.5">
+    <text x="220" y="173">机身速度指令与夹爪目标位姿</text>
+    <text x="660" y="173">相机图像与机器人状态</text>
+    <g font-size="20" font-weight="bold" fill="#155da6">
+      <text x="220" y="234">腿臂联合策略</text>
+      <text fill="#087a68" x="552" y="234">上层视觉策略</text>
+      <text fill="#087a68" x="768" y="234">下层全身控制</text>
+    </g>
+    <text x="220" y="261">同时输出腿部与机械臂的关节目标</text>
+    <text x="552" y="261">生成操作目标</text>
+    <text x="768" y="261">协调腿臂运动</text>
+  </g>
+</svg>

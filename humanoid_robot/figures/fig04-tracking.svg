@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" viewBox="0 0 760 224" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" font-size="14" fill="#16344e">
+<title>全身动作跟踪策略的训练与部署</title>
+<rect x=".5" y=".5" width="759" height="223" rx="12" fill="#f7fafc" stroke="#cbd9e5"/>
+<g transform="translate(0 0)">
+<rect x="14" y="14" width="92" height="88" rx="7" fill="#185da8"/><text x="60" y="53" font-weight="bold" fill="white">离线训练</text><text x="60" y="75" fill="#fff" font-size="13">PPO</text>
+<g transform="translate(123 14)">
+<rect width="140" height="56" rx="7" fill="#e4f0ff"/>
+<text x="70" y="22" font-weight="bold" fill="#185da8">重定向轨迹</text>
+<text x="70" y="43" font-size="13">关节与刚体参考</text>
+<path d="M140 28h14" stroke="#185da8" stroke-width="1.6"/><path d="M160 28l-7 -4v8Z" fill="#185da8"/></g>
+<g transform="translate(284 14)">
+<rect width="140" height="56" rx="7" fill="#e4f0ff"/>
+<text x="70" y="22" font-weight="bold" fill="#185da8">跟踪策略</text>
+<text x="70" y="43" font-size="13">参考与本体状态</text>
+<path d="M140 28h14" stroke="#185da8" stroke-width="1.6"/><path d="M160 28l-7 -4v8Z" fill="#185da8"/></g>
+<g transform="translate(445 14)">
+<rect width="140" height="56" rx="7" fill="#e4f0ff"/>
+<text x="70" y="22" font-weight="bold" fill="#185da8">仿真执行</text>
+<text x="70" y="43" font-size="13">Isaac Lab</text>
+<path d="M140 28h14" stroke="#185da8" stroke-width="1.6"/><path d="M160 28l-7 -4v8Z" fill="#185da8"/></g>
+<g transform="translate(606 14)">
+<rect width="140" height="56" rx="7" fill="#e4f0ff"/>
+<text x="70" y="22" font-weight="bold" fill="#185da8">轨迹评估</text>
+<text x="70" y="43" font-size="13">跟踪奖励与约束</text>
+</g>
+<path d="M676 70V90H354V77" fill="none" stroke="#185da8" stroke-width="1.6"/><path d="M354 70l-4 8h8Z" fill="#185da8"/>
+<rect x="377" y="78" width="278" height="24" fill="#f7fafc"/><text x="516" y="95" fill="#185da8" font-size="12.5">策略更新 · PPO 利用采样轨迹与奖励优化参数</text>
+</g>
+<g transform="translate(0 109)">
+<rect x="14" y="14" width="92" height="88" rx="7" fill="#06745e"/><text x="60" y="53" font-weight="bold" fill="white">在线部署</text><text x="60" y="75" fill="#fff" font-size="13">实机</text>
+<g transform="translate(123 14)">
+<rect width="140" height="56" rx="7" fill="#dbf5ed"/>
+<text x="70" y="22" font-weight="bold" fill="#06745e">参考输入</text>
+<text x="70" y="43" font-size="13">动作库或遥操作</text>
+<path d="M140 28h14" stroke="#06745e" stroke-width="1.6"/><path d="M160 28l-7 -4v8Z" fill="#06745e"/></g>
+<g transform="translate(284 14)">
+<rect width="140" height="56" rx="7" fill="#dbf5ed"/>
+<text x="70" y="22" font-weight="bold" fill="#06745e">策略推理</text>
+<text x="70" y="43" font-size="13">参考与本体状态</text>
+<path d="M140 28h14" stroke="#06745e" stroke-width="1.6"/><path d="M160 28l-7 -4v8Z" fill="#06745e"/></g>
+<g transform="translate(445 14)">
+<rect width="140" height="56" rx="7" fill="#dbf5ed"/>
+<text x="70" y="22" font-weight="bold" fill="#06745e">关节控制</text>
+<text x="70" y="43" font-size="13">目标位置与 PD</text>
+<path d="M140 28h14" stroke="#06745e" stroke-width="1.6"/><path d="M160 28l-7 -4v8Z" fill="#06745e"/></g>
+<g transform="translate(606 14)">
+<rect width="140" height="56" rx="7" fill="#dbf5ed"/>
+<text x="70" y="22" font-weight="bold" fill="#06745e">机器人本体</text>
+<text x="70" y="43" font-size="13">执行全身动作</text>
+</g>
+<path d="M676 70V90H354V77" fill="none" stroke="#06745e" stroke-width="1.6"/><path d="M354 70l-4 8h8Z" fill="#06745e"/>
+<rect x="377" y="78" width="278" height="24" fill="#f7fafc"/><text x="516" y="95" fill="#06745e" font-size="12.5">状态反馈 · IMU 与关节编码器</text>
+</g>
+<path d="M14 112H746" stroke="#c1d2df" stroke-dasharray="4 4"/>
+</svg>

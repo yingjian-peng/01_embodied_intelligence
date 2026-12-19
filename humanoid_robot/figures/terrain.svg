@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="284" viewBox="0 0 760 284" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#19344e">
+<title>深度感知、摆动足轨迹与目标落足点</title>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f3f7fb"/></linearGradient>
+<linearGradient id="navy" x2="0.6" y2="1"><stop stop-color="#284d6c"/><stop offset="1" stop-color="#102c45"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="759" height="283" rx="12" fill="url(#bg)" stroke="#d2deea"/>
+<defs>
+<linearGradient id="shell" x2="1" y2=".2"><stop stop-color="#93aec2"/><stop offset=".4" stop-color="#f7fbff"/><stop offset=".83" stop-color="#d4e4ee"/><stop offset="1" stop-color="#829cb2"/></linearGradient>
+<linearGradient id="fov"><stop stop-color="#68bbef" stop-opacity=".38"/><stop offset="1" stop-color="#a1ddff" stop-opacity=".13"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#b4c5d5" stroke-width=".7"/></pattern>
+<pattern id="land" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#0c8873" stroke-width="2"/></pattern>
+</defs>
+<path d="M208 42L731 97H652V146H489V195H326V244H269Z" fill="url(#fov)"/>
+<path d="M208 42L269 244" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L326 222" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L326 195" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L374 195" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L435 195" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L489 171" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L489 146" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L559 146" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L652 118" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L652 97" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path d="M208 42L731 97" stroke="#539cd4" stroke-width="1" opacity=".58" stroke-dasharray="4 4"/>
+<path id="steps" d="M20 244H326V195H489V146H652V97H740V266H20Z" fill="#dfe9f1"/>
+<path d="M20 244H326V195H489V146H652V97H740V106H661V155H498V204H335V253H20Z" fill="url(#hatch)"/>
+<path d="M20 244H326V195H489V146H652V97H740" fill="none" stroke="#405e78" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="350" y="191" width="116" height="8" fill="#abefda"/><rect x="350" y="191" width="116" height="8" fill="url(#land)"/><path d="M350 195h116" stroke="#07806b" stroke-width="2"/>
+<rect x="510" y="142" width="120" height="8" fill="#abefda"/><rect x="510" y="142" width="120" height="8" fill="url(#land)"/><path d="M510 146h120" stroke="#07806b" stroke-width="2"/>
+<rect x="671" y="93" width="60" height="8" fill="#abefda"/><rect x="671" y="93" width="60" height="8" fill="url(#land)"/><path d="M671 97h60" stroke="#07806b" stroke-width="2"/>
+<g stroke="#456078" stroke-width="1.3" stroke-linejoin="round">
+<path d="M190 82L225 107L251 88" stroke="#7894ac" stroke-width="13" fill="none"/>
+<path d="M246 86l6 -9 8 -2 4 8 -10 10Z" fill="#53718c"/>
+<path d="M180 143L177 192L148 234" fill="none" stroke="#64839c" stroke-width="16"/>
+<path d="M168 158l18 3 -1 24 -17 -1ZM163 200l13 6 -19 23 -12 -4Z" fill="#9cb5c7"/>
+<path d="M137 231h19l20 7v5h-41Z" fill="#486882"/>
+<path d="M186 54L181 75" stroke="#1e435c" stroke-width="14"/>
+<path d="M173 45Q169 24 186 23H199Q211 24 212 39L208 55L184 58Z" fill="url(#shell)"/>
+<path d="M188 34H211L213 46H190Z" fill="#13334d"/>
+<circle cx="207" cy="40" r="3.5" fill="#69d8ff"/>
+<path d="M159 74L188 64L209 78L201 107L189 119L158 112Z" fill="url(#shell)"/>
+<path d="M189 70l13 10 -7 15 -9 -2Z" fill="#2373ae"/>
+<path d="M165 113l25 5 -2 15 -24 -1Z" fill="url(#navy)"/>
+<path d="M154 130L189 128L201 146L177 158L154 149Z" fill="url(#shell)"/>
+<path d="M168 82L138 108L151 140" fill="none" stroke="#254563" stroke-width="12"/>
+<path d="M156 82l9 10 -19 16 -10 -9ZM132 115l14 -4 10 23 -14 4Z" fill="url(#shell)"/>
+<path d="M144 141l13 -4 5 11 -4 7 -9 -2Z" fill="#274860"/>
+<path d="M180 145L229 178L209 230" fill="none" stroke="#213e58" stroke-width="15"/>
+<path d="M183 159l12 -19 31 26 -11 18Z" fill="url(#shell)"/>
+<path d="M215 185l20 5 -17 35 -15 -5Z" fill="url(#shell)"/>
+<path d="M218 192l6 2 -10 22 -5 -2Z" fill="#1876b1" stroke="none"/>
+<path d="M199 228l17 -2 9 7 17 4 2 6h-49Z" fill="url(#shell)"/>
+<path d="M195 241h49" stroke="#183852" stroke-width="5"/>
+<circle cx="178" cy="43" r="5" fill="#24455e"/><circle cx="178" cy="43" r="3.25" fill="#ccdfeb"/><circle cx="178" cy="43" r="1.6" fill="#466f91" stroke="none"/><circle cx="168" cy="82" r="11" fill="#24455e"/><circle cx="168" cy="82" r="7.15" fill="#ccdfeb"/><circle cx="168" cy="82" r="3.52" fill="#466f91" stroke="none"/><circle cx="138" cy="108" r="7" fill="#24455e"/><circle cx="138" cy="108" r="4.55" fill="#ccdfeb"/><circle cx="138" cy="108" r="2.24" fill="#466f91" stroke="none"/><circle cx="180" cy="145" r="12" fill="#24455e"/><circle cx="180" cy="145" r="7.800000000000001" fill="#ccdfeb"/><circle cx="180" cy="145" r="3.84" fill="#466f91" stroke="none"/><circle cx="229" cy="178" r="10" fill="#24455e"/><circle cx="229" cy="178" r="6.5" fill="#ccdfeb"/><circle cx="229" cy="178" r="3.2" fill="#466f91" stroke="none"/><circle cx="209" cy="230" r="6" fill="#24455e"/><circle cx="209" cy="230" r="3.9000000000000004" fill="#ccdfeb"/><circle cx="209" cy="230" r="1.92" fill="#466f91" stroke="none"/><circle cx="177" cy="192" r="6" fill="#24455e"/><circle cx="177" cy="192" r="3.9000000000000004" fill="#ccdfeb"/><circle cx="177" cy="192" r="1.92" fill="#466f91" stroke="none"/>
+</g>
+<path d="M220 243C250 243 261 150 326 150S386 195 410 195" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M220 243C250 243 261 150 326 150S386 195 410 195" fill="none" stroke="#047761" stroke-width="2.8" stroke-dasharray="7 4"/>
+<path d="M283 165l-6 11 -5 -7Z" fill="#047761"/>
+<path d="M386 192v-11h15l13 7 18 1 4 5h-50Z" fill="#ccf2e7" stroke="#087e68" stroke-dasharray="4 2"/>
+<circle cx="410" cy="195" r="5" fill="#067863" stroke="white" stroke-width="2"/>
+<g fill="none" stroke="#986119" stroke-width="1.2">
+<path d="M306 195h29M306 244h20M314 201v37M326 156v33M320 150h12"/>
+<path d="M314 195l-3 7h6ZM314 244l-3 -7h6ZM326 150l-3 7h6ZM326 195l-3 -7h6Z" fill="#986119"/>
+</g>
+<g fill="#895211" font-size="13"><text x="276" y="225">阶高</text><text x="335" y="175">净空</text></g>
+<g stroke="#57748b" fill="none"><path d="M102 37H146L170 41M86 214H126L144 231M443 36V53M369 122H342L326 146M410 202V220M573 152V173"/></g>
+<text x="24" y="41">深度传感器</text><text x="30" y="218">支撑足</text>
+<text x="443" y="29" text-anchor="middle" fill="#1d6499" font-weight="bold">深度观测范围</text>
+<text x="377" y="127" fill="#056553" font-weight="bold">摆动足轨迹</text>
+<text x="410" y="237" text-anchor="middle">目标落足点</text>
+<text x="573" y="190" text-anchor="middle">候选支撑区域</text>
+</svg>
