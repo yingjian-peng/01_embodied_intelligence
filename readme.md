@@ -6,8 +6,8 @@
 
 | 研究平台 | 主要内容 | 在线阅读 | 打印版 |
 | --- | --- | :---: | :---: |
-| 双足人形机器人 | 移动控制、全身动作跟踪、原地物体操作、移动操作、视觉语言动作模型（VLA） | [Markdown](humanoid_robot/技术路线.md) | [A4 PDF](humanoid_robot/PDF/双足人形机器人运动控制与操作技术路线-A4.pdf) |
-| 四足机器人 | 强化学习运动控制、模仿学习与动作跟踪、移动操作、特种动作 | [Markdown](quadruped_robot/技术路线.md) | [A4 PDF](quadruped_robot/PDF/四足机器人运动控制与操作技术路线-A4.pdf) |
-| 固定基座双臂机器人 | 传统双臂操作、强化学习、模仿学习、面向原地操作的 VLA | [Markdown](fixed_base_dual_arm/技术路线.md) | [A4 PDF](fixed_base_dual_arm/PDF/固定基座双臂机器人操作技术路线-A4.pdf) |
+| 双足人形机器人 | 强化学习运动控制、模仿学习与动作跟踪、原地物体操作、移动操作、视觉语言动作模型（VLA） | [Markdown](humanoid_robot/双足人形机器人运动控制与操作技术路线.md) | [A4 PDF](humanoid_robot/双足人形机器人运动控制与操作技术路线.pdf) |
+| 四足机器人 | 强化学习运动控制、模仿学习与动作跟踪、移动操作、特种动作 | [Markdown](quadruped_robot/四足机器人运动控制技术路线.md) | [A4 PDF](quadruped_robot/四足机器人运动控制技术路线.pdf) |
+| 固定基座双臂机器人 | 传统双臂操作、强化学习、模仿学习、面向原地操作的 VLA 与力感知 VLA | [Markdown](fixed_base_dual_arm/技术路线.md) | [A4 PDF](fixed_base_dual_arm/PDF/固定基座双臂机器人操作技术路线-A4.pdf) |
 
-各专题目录中的 `技术路线.md` 为正文，`figures/` 保存配图，`PDF/` 保存彩色 A4 竖版报告。
+各专题的 Markdown 文档为最新正文，配图保存在对应的 `figures/` 目录。固定基座双臂机器人的力感知 VLA 专题见 Markdown 第 4.1 节，当前打印版尚未收录。
