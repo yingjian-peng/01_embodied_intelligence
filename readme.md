@@ -11,3 +11,11 @@
 | 固定基座双臂机器人 | 传统双臂操作、强化学习、模仿学习、面向原地操作的 VLA 与力感知 VLA | [Markdown](fixed_base_dual_arm/技术路线.md) | [A4 PDF](fixed_base_dual_arm/PDF/固定基座双臂机器人操作技术路线-A4.pdf) |
 
 各专题的 Markdown 文档为最新正文，配图保存在对应的 `figures/` 目录。固定基座双臂机器人的力感知 VLA 专题见 Markdown 第 4.1 节，当前打印版尚未收录。
+
+
+
+2026.12.22 最新科技进展
+
+(1) Super Visial Minic      
+(2) pi 1.0                  需要提交申请,它是云端上传数据与训练然后调用的
+(3) GPT-Ada                 普通人,高校等基本没资格用，需要资质申请
